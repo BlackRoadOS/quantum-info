@@ -1,0 +1,6 @@
+name = "blackroadquantum-info"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+routes = [
+  { pattern = "blackroadquantum.info/*", custom_domain = true }
+]
